@@ -1,0 +1,7 @@
+langchain
+langchain-google-genai
+langchain-core
+pydantic
+streamlit
+python-dotenv
+langfuse>=3.0.0
